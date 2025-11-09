@@ -1,0 +1,41 @@
+﻿@model _24DH112651_Be2.Models.ViewModel.HomeProductVM
+@using PagedList.Mvc
+
+@* Liên kết Stylesheet lần nữa nếu cần *@
+<link rel="stylesheet" type="text/css" href="~/Content/myStyle/CustomerHome.css" />
+
+@if (Model.NewProducts != null && Model.NewProducts.Any())
+{
+    <section class="container-fluid listProduct">
+        <h2>Sản phẩm mới</h2>
+        <ul class="list-container">
+            @foreach (var product in Model.NewProducts)
+            {
+                <li class="lproduct-item">
+                    <a href="@Url.Action("ProductDetail", "Home", new { id = product.ProductID })">
+                        @* Sửa: Dùng truy cập trực tiếp @product.ProductImage *@
+                        <img src="@product.ProductImage" />
+                    </a>
+                    <div>
+                        <p class="prodPrice">@product.ProductPrice</p> @* Sửa: Dùng truy cập trực tiếp *@
+                        <p class="prodName">@product.ProductName</p> @* Sửa: Dùng truy cập trực tiếp *@
+
+                        @* FIX LỖI: Truy cập hàm Count() trực tiếp *@
+                        <p class="prodSale">Đã bán: @product.OrderDetails.Count()</p>
+
+                        @* Bạn cũng nên thêm Tên danh mục vào đây cho đầy đủ (Category Name) *@
+                        @* <p class="prodCate">@product.Category.CategoryName</p> *@
+                    </div>
+                </li>
+            }
+        </ul>
+    </section>
+
+    <div class="pagination-container">
+        @Html.PagedListPager(Model.NewProducts, page => Url.Action("Index", new { page, searchTerm = Model.SearchTerm }))
+    </div>
+}
+else
+{
+    <p>Không tìm được sản phẩm nào phù hợp.</p>
+}

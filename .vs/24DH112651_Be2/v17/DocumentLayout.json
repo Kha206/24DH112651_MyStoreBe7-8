@@ -1,0 +1,261 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\LTW\\24DH112651_MyStoreBe8\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6C05C853-7F04-4669-A40F-209E5C6BB440}|24DH112651_Be2\\24DH112651_Be2.csproj|d:\\ltw\\24dh112651_mystorebe8\\24dh112651_be2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C05C853-7F04-4669-A40F-209E5C6BB440}|24DH112651_Be2\\24DH112651_Be2.csproj|solutionrelative:24dh112651_be2\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C05C853-7F04-4669-A40F-209E5C6BB440}|24DH112651_Be2\\24DH112651_Be2.csproj|D:\\LTW\\24DH112651_MyStoreBe8\\24dh112651_be2\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C05C853-7F04-4669-A40F-209E5C6BB440}|24DH112651_Be2\\24DH112651_Be2.csproj|solutionrelative:24dh112651_be2\\areas\\admin\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C05C853-7F04-4669-A40F-209E5C6BB440}|24DH112651_Be2\\24DH112651_Be2.csproj|D:\\LTW\\24DH112651_MyStoreBe8\\24dh112651_be2\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C05C853-7F04-4669-A40F-209E5C6BB440}|24DH112651_Be2\\24DH112651_Be2.csproj|solutionrelative:24dh112651_be2\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C05C853-7F04-4669-A40F-209E5C6BB440}|24DH112651_Be2\\24DH112651_Be2.csproj|D:\\LTW\\24DH112651_MyStoreBe8\\24dh112651_be2\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C05C853-7F04-4669-A40F-209E5C6BB440}|24DH112651_Be2\\24DH112651_Be2.csproj|solutionrelative:24dh112651_be2\\global.asax.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C05C853-7F04-4669-A40F-209E5C6BB440}|24DH112651_Be2\\24DH112651_Be2.csproj|D:\\LTW\\24DH112651_MyStoreBe8\\24dh112651_be2\\views\\home\\productdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C05C853-7F04-4669-A40F-209E5C6BB440}|24DH112651_Be2\\24DH112651_Be2.csproj|solutionrelative:24dh112651_be2\\views\\home\\productdetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C05C853-7F04-4669-A40F-209E5C6BB440}|24DH112651_Be2\\24DH112651_Be2.csproj|D:\\LTW\\24DH112651_MyStoreBe8\\24dh112651_be2\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C05C853-7F04-4669-A40F-209E5C6BB440}|24DH112651_Be2\\24DH112651_Be2.csproj|solutionrelative:24dh112651_be2\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C05C853-7F04-4669-A40F-209E5C6BB440}|24DH112651_Be2\\24DH112651_Be2.csproj|D:\\LTW\\24DH112651_MyStoreBe8\\24dh112651_be2\\models\\viewmodel\\checkoutvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C05C853-7F04-4669-A40F-209E5C6BB440}|24DH112651_Be2\\24DH112651_Be2.csproj|solutionrelative:24dh112651_be2\\models\\viewmodel\\checkoutvm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C05C853-7F04-4669-A40F-209E5C6BB440}|24DH112651_Be2\\24DH112651_Be2.csproj|D:\\LTW\\24DH112651_MyStoreBe8\\24dh112651_be2\\areas\\admin\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C05C853-7F04-4669-A40F-209E5C6BB440}|24DH112651_Be2\\24DH112651_Be2.csproj|solutionrelative:24dh112651_be2\\areas\\admin\\views\\categories\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C05C853-7F04-4669-A40F-209E5C6BB440}|24DH112651_Be2\\24DH112651_Be2.csproj|D:\\LTW\\24DH112651_MyStoreBe8\\24dh112651_be2\\models\\mystoremodel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{6C05C853-7F04-4669-A40F-209E5C6BB440}|24DH112651_Be2\\24DH112651_Be2.csproj|solutionrelative:24dh112651_be2\\models\\mystoremodel.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C05C853-7F04-4669-A40F-209E5C6BB440}|24DH112651_Be2\\24DH112651_Be2.csproj|D:\\LTW\\24DH112651_MyStoreBe8\\24dh112651_be2\\views\\order\\ordersuccess.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C05C853-7F04-4669-A40F-209E5C6BB440}|24DH112651_Be2\\24DH112651_Be2.csproj|solutionrelative:24dh112651_be2\\views\\order\\ordersuccess.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C05C853-7F04-4669-A40F-209E5C6BB440}|24DH112651_Be2\\24DH112651_Be2.csproj|D:\\LTW\\24DH112651_MyStoreBe8\\24dh112651_be2\\views\\order\\orderhistory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C05C853-7F04-4669-A40F-209E5C6BB440}|24DH112651_Be2\\24DH112651_Be2.csproj|solutionrelative:24dh112651_be2\\views\\order\\orderhistory.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C05C853-7F04-4669-A40F-209E5C6BB440}|24DH112651_Be2\\24DH112651_Be2.csproj|D:\\LTW\\24DH112651_MyStoreBe8\\24dh112651_be2\\views\\shared\\_customerlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C05C853-7F04-4669-A40F-209E5C6BB440}|24DH112651_Be2\\24DH112651_Be2.csproj|solutionrelative:24dh112651_be2\\views\\shared\\_customerlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C05C853-7F04-4669-A40F-209E5C6BB440}|24DH112651_Be2\\24DH112651_Be2.csproj|D:\\LTW\\24DH112651_MyStoreBe8\\24dh112651_be2\\models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C05C853-7F04-4669-A40F-209E5C6BB440}|24DH112651_Be2\\24DH112651_Be2.csproj|solutionrelative:24dh112651_be2\\models\\orderdetail.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C05C853-7F04-4669-A40F-209E5C6BB440}|24DH112651_Be2\\24DH112651_Be2.csproj|D:\\LTW\\24DH112651_MyStoreBe8\\24dh112651_be2\\views\\order\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C05C853-7F04-4669-A40F-209E5C6BB440}|24DH112651_Be2\\24DH112651_Be2.csproj|solutionrelative:24dh112651_be2\\views\\order\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C05C853-7F04-4669-A40F-209E5C6BB440}|24DH112651_Be2\\24DH112651_Be2.csproj|D:\\LTW\\24DH112651_MyStoreBe8\\24dh112651_be2\\views\\home\\_pvtopproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{6C05C853-7F04-4669-A40F-209E5C6BB440}|24DH112651_Be2\\24DH112651_Be2.csproj|solutionrelative:24dh112651_be2\\views\\home\\_pvtopproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrderHistory.cshtml",
+              "DocumentMoniker": "D:\\LTW\\24DH112651_MyStoreBe8\\24DH112651_Be2\\Views\\Order\\OrderHistory.cshtml",
+              "RelativeDocumentMoniker": "24DH112651_Be2\\Views\\Order\\OrderHistory.cshtml",
+              "ToolTip": "D:\\LTW\\24DH112651_MyStoreBe8\\24DH112651_Be2\\Views\\Order\\OrderHistory.cshtml",
+              "RelativeToolTip": "24DH112651_Be2\\Views\\Order\\OrderHistory.cshtml",
+              "ViewState": "AgIAABEAAAAAAAAAAAAwwDEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-09T03:17:57.675Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\LTW\\24DH112651_MyStoreBe8\\24DH112651_Be2\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "24DH112651_Be2\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\LTW\\24DH112651_MyStoreBe8\\24DH112651_Be2\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "24DH112651_Be2\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-09T03:06:47.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "OrderDetail.cs",
+              "DocumentMoniker": "D:\\LTW\\24DH112651_MyStoreBe8\\24DH112651_Be2\\Models\\OrderDetail.cs",
+              "RelativeDocumentMoniker": "24DH112651_Be2\\Models\\OrderDetail.cs",
+              "ToolTip": "D:\\LTW\\24DH112651_MyStoreBe8\\24DH112651_Be2\\Models\\OrderDetail.cs",
+              "RelativeToolTip": "24DH112651_Be2\\Models\\OrderDetail.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAYwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T02:52:20.304Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OrderSuccess.cshtml",
+              "DocumentMoniker": "D:\\LTW\\24DH112651_MyStoreBe8\\24DH112651_Be2\\Views\\Order\\OrderSuccess.cshtml",
+              "RelativeDocumentMoniker": "24DH112651_Be2\\Views\\Order\\OrderSuccess.cshtml",
+              "ToolTip": "D:\\LTW\\24DH112651_MyStoreBe8\\24DH112651_Be2\\Views\\Order\\OrderSuccess.cshtml*",
+              "RelativeToolTip": "24DH112651_Be2\\Views\\Order\\OrderSuccess.cshtml*",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAwwE8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-09T02:22:53.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "D:\\LTW\\24DH112651_MyStoreBe8\\24DH112651_Be2\\Views\\Order\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "24DH112651_Be2\\Views\\Order\\Checkout.cshtml",
+              "ToolTip": "D:\\LTW\\24DH112651_MyStoreBe8\\24DH112651_Be2\\Views\\Order\\Checkout.cshtml",
+              "RelativeToolTip": "24DH112651_Be2\\Views\\Order\\Checkout.cshtml",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwFAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-09T02:21:02.762Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "D:\\LTW\\24DH112651_MyStoreBe8\\24DH112651_Be2\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "24DH112651_Be2\\Controllers\\OrderController.cs",
+              "ToolTip": "D:\\LTW\\24DH112651_MyStoreBe8\\24DH112651_Be2\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "24DH112651_Be2\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAG4AAAAAAAAAAAAowIsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T02:18:36.325Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CheckoutVM.cs",
+              "DocumentMoniker": "D:\\LTW\\24DH112651_MyStoreBe8\\24DH112651_Be2\\Models\\ViewModel\\CheckoutVM.cs",
+              "RelativeDocumentMoniker": "24DH112651_Be2\\Models\\ViewModel\\CheckoutVM.cs",
+              "ToolTip": "D:\\LTW\\24DH112651_MyStoreBe8\\24DH112651_Be2\\Models\\ViewModel\\CheckoutVM.cs",
+              "RelativeToolTip": "24DH112651_Be2\\Models\\ViewModel\\CheckoutVM.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA3wB0AAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-09T02:17:51.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MyStoreModel.edmx [Diagram1]",
+              "DocumentMoniker": "D:\\LTW\\24DH112651_MyStoreBe8\\24DH112651_Be2\\Models\\MyStoreModel.edmx",
+              "RelativeDocumentMoniker": "24DH112651_Be2\\Models\\MyStoreModel.edmx",
+              "ToolTip": "D:\\LTW\\24DH112651_MyStoreBe8\\24DH112651_Be2\\Models\\MyStoreModel.edmx [Diagram1]",
+              "RelativeToolTip": "24DH112651_Be2\\Models\\MyStoreModel.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-11-09T02:13:22.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "_PVTopProduct.cshtml",
+              "DocumentMoniker": "D:\\LTW\\24DH112651_MyStoreBe8\\24DH112651_Be2\\Views\\Home\\_PVTopProduct.cshtml",
+              "RelativeDocumentMoniker": "24DH112651_Be2\\Views\\Home\\_PVTopProduct.cshtml",
+              "ToolTip": "D:\\LTW\\24DH112651_MyStoreBe8\\24DH112651_Be2\\Views\\Home\\_PVTopProduct.cshtml",
+              "RelativeToolTip": "24DH112651_Be2\\Views\\Home\\_PVTopProduct.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAgwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-09T02:00:00.491Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductDetails.cshtml",
+              "DocumentMoniker": "D:\\LTW\\24DH112651_MyStoreBe8\\24DH112651_Be2\\Views\\Home\\ProductDetails.cshtml",
+              "RelativeDocumentMoniker": "24DH112651_Be2\\Views\\Home\\ProductDetails.cshtml",
+              "ToolTip": "D:\\LTW\\24DH112651_MyStoreBe8\\24DH112651_Be2\\Views\\Home\\ProductDetails.cshtml",
+              "RelativeToolTip": "24DH112651_Be2\\Views\\Home\\ProductDetails.cshtml",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAowB0AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-09T01:47:45.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\LTW\\24DH112651_MyStoreBe8\\24DH112651_Be2\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "24DH112651_Be2\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\LTW\\24DH112651_MyStoreBe8\\24DH112651_Be2\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "24DH112651_Be2\\Areas\\Admin\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-02T03:59:43.143Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_CustomerLayout.cshtml",
+              "DocumentMoniker": "D:\\LTW\\24DH112651_MyStoreBe8\\24DH112651_Be2\\Views\\Shared\\_CustomerLayout.cshtml",
+              "RelativeDocumentMoniker": "24DH112651_Be2\\Views\\Shared\\_CustomerLayout.cshtml",
+              "ToolTip": "D:\\LTW\\24DH112651_MyStoreBe8\\24DH112651_Be2\\Views\\Shared\\_CustomerLayout.cshtml",
+              "RelativeToolTip": "24DH112651_Be2\\Views\\Shared\\_CustomerLayout.cshtml",
+              "ViewState": "AgIAAHMAAAAAAAAAAAAwwJMAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-08T08:41:52.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\LTW\\24DH112651_MyStoreBe8\\24DH112651_Be2\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "24DH112651_Be2\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\LTW\\24DH112651_MyStoreBe8\\24DH112651_Be2\\Controllers\\AccountController.cs*",
+              "RelativeToolTip": "24DH112651_Be2\\Controllers\\AccountController.cs*",
+              "ViewState": "AgIAAGUAAAAAAAAAAAAgwKoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T06:25:30.168Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Global.asax.cs",
+              "DocumentMoniker": "D:\\LTW\\24DH112651_MyStoreBe8\\24DH112651_Be2\\Global.asax.cs",
+              "RelativeDocumentMoniker": "24DH112651_Be2\\Global.asax.cs",
+              "ToolTip": "D:\\LTW\\24DH112651_MyStoreBe8\\24DH112651_Be2\\Global.asax.cs",
+              "RelativeToolTip": "24DH112651_Be2\\Global.asax.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAkwDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T08:27:14.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\LTW\\24DH112651_MyStoreBe8\\24DH112651_Be2\\Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "RelativeDocumentMoniker": "24DH112651_Be2\\Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "ToolTip": "D:\\LTW\\24DH112651_MyStoreBe8\\24DH112651_Be2\\Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "RelativeToolTip": "24DH112651_Be2\\Areas\\Admin\\Views\\Categories\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-08T05:49:42.205Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

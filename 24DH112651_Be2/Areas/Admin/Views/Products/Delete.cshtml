@@ -1,0 +1,30 @@
+﻿@model _24DH112651_Be2.Models.Product
+
+@{
+    ViewBag.Title = "Delete";
+    Layout = "~/Areas/Admin/Views/Shared/_Layout.cshtml";
+}
+
+<h2 class="bg-success">XÓA SẢN PHẨM</h2>
+<h4 class="alert-danger">Bạn thực sự muốn xóa sản phẩm này à?</h4>
+
+@* Hiển thị thông tin sản phẩm *@
+@Html.Partial("PVProductInfo", Model)
+
+@*============================================*@
+@* FIX CHÍNH: BẮT ĐẦU FORM XÓA CÓ PHƯƠNG THỨC POST *@
+@*============================================*@
+@using (Html.BeginForm())
+{
+    @Html.AntiForgeryToken() @* BẮT BUỘC để bảo mật *@
+
+    <div class="form-actions no-color">
+        <div class="col-md-offset-3 col-md-9">
+            <input type="submit" value="Xóa" class="btn btn-danger" /> |
+
+            @Html.ActionLink("Sửa", "Edit", new { id = Model.ProductID }, new { @class = "btn btn-primary" }) |
+
+            @Html.ActionLink("Quay lại danh sách", "Index", null, new { @class = "btn btn-default" })
+        </div>
+    </div>
+}

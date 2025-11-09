@@ -1,0 +1,81 @@
+﻿@model _24DH112651_Be2.Models.ViewModel.CheckoutVM
+@{
+    ViewBag.Title = "Thanh toán";
+    Layout = "~/Views/Shared/_CustomerLayout.cshtml";
+}
+
+<h2>THANH TOÁN</h2>
+
+@using (Html.BeginForm("Checkout", "Order", FormMethod.Post, new { @class = "form-horizontal" }))
+{
+    @Html.AntiForgeryToken()
+    <div class="row">
+        <div class="col-md-8">
+            <h4>Thông tin đơn hàng</h4>
+            <table class="table">
+                <tr>
+                    <th>Sản phẩm</th>
+                    <th>Số lượng</th>
+                    <th>Đơn giá</th>
+                    <th>Thành tiền</th>
+                </tr>
+                @foreach (var item in Model.CartItems)
+                {
+                    <tr>
+                        <td>@item.ProductName</td>
+                        <td>@item.Quantity</td>
+                        <td>@item.UnitPrice.ToString("N0") đ</td>
+                        <td>@item.TotalPrice.ToString("N0") đ</td>
+                    </tr>
+                }
+            </table>
+            <hr />
+            <h4>Thông tin giao hàng</h4>
+
+            <div class="form-group">
+                @Html.LabelFor(m => m.ShippingAddress, new { @class = "control-label col-md-4" })
+                <div class="col-md-10">
+                    @Html.TextBoxFor(m => m.ShippingAddress, new { @class = "form-control" })
+                    @Html.ValidationMessageFor(m => m.ShippingAddress, "", new { @class = "text-danger" })
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(m => m.ShippingMethod, new { @class = "control-label col-md-4" })
+                <div class="col-md-10">
+                    @Html.RadioButtonFor(m => m.ShippingMethod, "Giao hàng nhanh", new { id = "ship1" }) <label for="ship1">Giao hàng nhanh (20.000đ)</label> <br />
+                    @Html.RadioButtonFor(m => m.ShippingMethod, "Giao hàng tiết kiệm", new { id = "ship2" }) <label for="ship2">Giao hàng tiết kiệm (15.000đ)</label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                @Html.LabelFor(m => m.PaymentMethod, new { @class = "control-label col-md-4" })
+                <div class="col-md-10">
+                    @Html.RadioButtonFor(m => m.PaymentMethod, "COD", new { id = "pay1" }) <label for="pay1">Thanh toán khi nhận hàng (COD)</label> <br />
+                    @Html.RadioButtonFor(m => m.PaymentMethod, "Bank", new { id = "pay2" }) <label for="pay2">Chuyển khoản ngân hàng</label> <br />
+                    @Html.RadioButtonFor(m => m.PaymentMethod, "PayPal", new { id = "pay3" }) <label for="pay3">PayPal</label>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="col-md-4">
+            <h4>Tổng cộng</h4>
+            <table class="table">
+                <tr>
+                    <td>Tạm tính:</td>
+                    <td style="text-align:right">@Model.TotalAmount.ToString("N0") đ</td>
+                </tr>
+                <tr>
+                    <td>Phí vận chuyển:</td>
+                    <td style="text-align:right">(Sẽ tính sau)</td>
+                </tr>
+                <tr>
+                    <td><strong>Tổng cộng:</strong></td>
+                    <td style="text-align:right"><strong>@Model.TotalAmount.ToString("N0") đ</strong></td>
+                </tr>
+            </table>
+            <input type="submit" value="ĐẶT HÀNG" class="btn btn-primary" style="width:100%" />
+        </div>
+    </div>
+}

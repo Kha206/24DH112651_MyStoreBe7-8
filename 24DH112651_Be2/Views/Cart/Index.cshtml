@@ -1,0 +1,129 @@
+﻿@model _24DH112651_Be2.Models.ViewModel.Cart
+
+@{
+    ViewBag.Title = "Giỏ hàng";
+    Layout = "~/Views/Shared/_CustomerLayout.cshtml";
+}
+
+@* CSS và JavaScript (giống bản cơ bản) *@
+<style>
+    .shoppingcart {
+        background-color: ghostwhite;
+    }
+
+    .cart-section {
+        background-color: white;
+        border: 1px groove #ffffff;
+        border-radius: 10px;
+        padding: 10px 5px;
+        margin: 10px;
+    }
+
+    .cart-button {
+        width: 250px;
+        border: 1px solid #808080;
+        margin: 5px;
+    }
+
+    .shoppingcart tr {
+        font-size: smaller;
+    }
+</style>
+<script language="JavaScript">
+    function cartUpdateQuantity(id, newQuantity) {
+        if (newQuantity < 1) return;
+        const form = document.createElement('form');
+        form.method = 'post';
+        form.action = '@Url.Action("UpdateQuantity", "Cart")';
+        const idInput = document.createElement('input');
+        idInput.type = 'hidden'; idInput.name = 'id'; idInput.value = id;
+        form.appendChild(idInput);
+        const quantityInput = document.createElement('input');
+        quantityInput.type = 'hidden'; quantityInput.name = 'quantity'; quantityInput.value = newQuantity;
+        form.appendChild(quantityInput);
+        document.body.appendChild(form);
+        form.submit();
+    }
+</script>
+
+
+<div class="row shoppingcart">
+    <h2>GIỎ HÀNG</h2>
+
+    @if (Model != null && Model.Items.Any())
+    {
+        @* SỬA: Chia layout 8-3 *@
+        <div class="col-md-8">
+            @* SỬA LỖI: LẶP QUA CÁC NHÓM SẢN PHẨM (GroupedItems) *@
+            @foreach (var categoryGroup in Model.GroupedItems)
+            {
+                <div class="cart-section">
+                    <h3>@categoryGroup.Key</h3> @* Tên danh mục *@
+                    <table class="table">
+                        <thead>
+                            <tr>
+                                <th colspan="2">Sản phẩm</th>
+                                <th>Đơn giá</th>
+                                <th>Số lượng</th>
+                                <th>Thành tiền</th>
+                                <th>
+                                    @* ===== SỬA ẢNH LỖI 1 (XÓA TẤT CẢ) ===== *@
+                                    @Html.ActionLink("Xóa tất cả", "ClearCart", "Cart", null, new { @class = "btn btn-danger btn-sm" })
+                                </th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @* Lặp qua các sản phẩm trong nhóm *@
+                            @foreach (var item in categoryGroup)
+                            {
+                                <tr>
+                                    <td><img src="@item.ProductImage" alt="@item.ProductName" style="max-height:80px;" /></td>
+                                    <td>@item.ProductName</td>
+                                    <td>@item.UnitPrice.ToString("N0") đ</td>
+                                    <td>
+                                        @* SỬA: Dùng JavaScript (onclick) thay vì form *@
+                                        @using (Html.BeginForm("UpdateQuantity", "Cart", FormMethod.Post))
+                                        {
+                                            @Html.Hidden("id", item.ProductID)
+                                            <button type="button" style="width: 20px;" onclick="cartUpdateQuantity(@item.ProductID, @item.Quantity - 1)">-</button>
+                                            <input type="number" name="quantity" value="@item.Quantity" min="1" max="100" style="width: 40px; text-align: right;" readonly />
+                                            <button type="button" style="width: 20px;" onclick="cartUpdateQuantity(@item.ProductID, @item.Quantity + 1)">+</button>
+                                        }
+                                    </td>
+                                    <td>@item.TotalPrice.ToString("N0") đ</td>
+                                    <td>
+                                        @* ===== SỬA ẢNH LỖI 2 (XÓA TỪNG CÁI) ===== *@
+                                        @Html.ActionLink("Xóa", "RemoveFromCart", "Cart", new { id = item.ProductID }, new { @class = "btn btn-warning btn-sm" })
+                                    </td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            }
+        </div>
+
+        @* Phần tổng tiền và Mua hàng *@
+        <div class="col-md-3 cart-section">
+            <div>
+                <span>Tổng giá trị: </span>
+                <span style="color: red; font-size: 18px;">@Model.TotalValue().ToString("N0") đ</span>
+            </div>
+            @Html.ActionLink("Mua hàng", "Checkout", "Order", null, new { @class = "btn btn-danger cart-button" })
+        </div>
+
+        @* Nút Tiếp tục mua hàng *@
+        <div class="col-md-12 cart-section">
+            @Html.ActionLink("Tiếp tục mua hàng", "Index", "Home", null, new { @class = "btn btn-warning cart-button" })
+        </div>
+    }
+    else
+    {
+        <p>Bạn chưa có sản phẩm nào trong giỏ hàng.</p>
+    }
+
+    @* THÊM MỚI: GỌI PARTIAL VIEW SẢN PHẨM TƯƠNG TỰ *@
+    <div class="col-md-12 cart-section">
+        @Html.Partial("_PVSimilarProduct", Model)
+    </div>
+</div>

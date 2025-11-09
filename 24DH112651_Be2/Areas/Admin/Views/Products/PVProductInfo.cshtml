@@ -1,0 +1,35 @@
+﻿@model _24DH112651_Be2.Models.Product
+@{
+    ViewBag.Title = "Delete";
+    Layout = "~/Areas/Admin/Views/Shared/_Layout.cshtml";
+}
+
+<head>
+    <style>
+        img {
+            height: 250px;
+            width: 250px;
+        }
+    </style>
+</head>
+
+
+<div class="container-fluid">
+    <div class="div-horizontal">
+        <div class="col-md-4">
+            <img src="   @Html.DisplayFor(model => model.ProductImage)" />
+        </div>
+        <div class="col-md-3">
+            <dl>
+                <dt>Tên sản phẩm</dt>
+                <dd> @Html.DisplayFor(model => model.ProductName)</dd>
+                <dt> Mô tả</dt>
+                <dd> @Html.DisplayFor(model => model.ProductDescription)</dd>
+                <dt>Đơn giá</dt>
+                <dd> @Html.DisplayFor(model => model.ProductPrice)</dd>
+                <dt>Danh mục</dt>
+                <dd>@Html.DisplayFor(model => model.Category.CategoryName)</dd>
+            </dl>
+        </div>
+    </div>
+</div>

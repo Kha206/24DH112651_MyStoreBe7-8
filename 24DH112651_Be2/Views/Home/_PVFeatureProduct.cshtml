@@ -1,0 +1,36 @@
+﻿@model _24DH112651_Be2.Models.ViewModel.HomeProductVM
+
+@* Link CSS (nếu cần) *@
+<link rel="stylesheet" type="text/css" href="~/Content/myStyle/CustomerHome.css" />
+
+@if (Model.FeaturedProducts != null && Model.FeaturedProducts.Any())
+{
+    <section class="container-fluid featureProd">
+        <h2>Sản phẩm nổi bật</h2>
+        <div class="feature-container">
+            @foreach (var product in Model.FeaturedProducts)
+            {
+                <div class="fproduct-item">
+                    <a href="@Url.Action("ProductDetail", "Home", new { id = product.ProductID })">
+                        @* SỬA: Bỏ Html.DisplayFor, gọi trực tiếp *@
+                        <img src="@product.ProductImage" />
+                    </a>
+                    <div>
+                        @* SỬA: Bỏ Html.DisplayFor, gọi trực tiếp *@
+                        <p class="prodPrice">@product.ProductPrice</p>
+
+                        @* SỬA: Bỏ Html.DisplayFor, gọi trực tiếp *@
+                        <p class="prodName">@product.ProductName</p>
+
+                        @* SỬA: Bỏ dấu ) thừa ở cuối *@
+                        <p class="prodCate">@product.Category.CategoryName</p>
+
+                        @* SỬA: Bỏ dấu ) thừa ở cuối *@
+                        <p class="prodSale">Đã bán: @product.OrderDetails.Count()</p>
+                    </div>
+                </div>
+            }
+        </div>
+    </section>
+    <hr />
+}
